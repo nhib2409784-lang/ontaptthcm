@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn tập Tư tưởng Hồ Chí Minh</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff3f8;--card:#fff;--ink:#6b4660;--soft:#a98399;--pink:#ff8fb8;--pink2:#ffd6e7;--blue:#c3e6ff;--mint:#cdf6e3;--yel:#fff0b5;--lav:#e6dcff;--bad:#ff6b8b;--ok:#4fcf9a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b1f30;--card:#3b2b42;--ink:#ffe8f3;--soft:#d3b2c6;--pink2:#5a3550;--blue:#2f4a63;--mint:#2a5446;--yel:#5c5330;--lav:#4a3f6b}}
+:root[data-theme="dark"]{--bg:#2b1f30;--card:#3b2b42;--ink:#ffe8f3;--soft:#d3b2c6;--pink2:#5a3550;--blue:#2f4a63;--mint:#2a5446;--yel:#5c5330;--lav:#4a3f6b}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;background:var(--bg) radial-gradient(circle at 10% 10%,var(--pink2) 0 6%,transparent 7%),radial-gradient(circle at 90% 30%,var(--blue) 0 8%,transparent 9%),radial-gradient(circle at 20% 90%,var(--yel) 0 7%,transparent 8%);color:var(--ink);font:500 16px/1.5 Quicksand,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:14px 16px 40px}
+h1,h2,.big{font-family:'Baloo 2',Quicksand,sans-serif;margin:0}
+h1{font-size:2rem;line-height:1.1;text-align:center;font-weight:800}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.pill{background:var(--card);border:3px solid var(--pink2);border-radius:99px;padding:4px 14px;font-weight:700;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem}
+.sub{text-align:center;color:var(--soft);margin:4px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:18px}
+.chip{border:3px solid var(--pink2);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 14px;font:700 .95rem Quicksand,sans-serif;cursor:pointer}
+.chip.on{background:var(--pink);border-color:var(--pink);color:#fff}
+.mode{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:0;border-radius:28px;padding:16px 20px;margin-bottom:14px;cursor:pointer;color:var(--ink);font-family:inherit;box-shadow:0 6px 0 rgba(255,143,184,.35);transition:transform .15s}
+.mode:hover{transform:translateY(-3px) rotate(-.6deg)}.mode:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(255,143,184,.35)}
+.mode b{font:800 1.3rem 'Baloo 2',sans-serif;display:block;line-height:1.2}.mode span.e{font-size:2.4rem}
+.m1{background:var(--yel)}.m2{background:var(--blue)}.m3{background:var(--mint)}
+.card{background:var(--card);border-radius:28px;padding:20px;border:4px solid var(--pink2);box-shadow:0 6px 0 var(--pink2)}
+.hud{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:700}
+.bar{height:12px;background:var(--pink2);border-radius:9px;overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;background:var(--pink);border-radius:9px;transition:width .3s}
+.q{font:800 1.3rem/1.35 'Baloo 2',sans-serif;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;margin-bottom:10px;padding:12px 16px;border-radius:20px;border:3px solid var(--pink2);background:var(--card);color:var(--ink);font:700 1rem Quicksand,sans-serif;cursor:pointer;transition:transform .12s}
+.opt:hover:not(:disabled){transform:scale(1.02);border-color:var(--pink)}
+.opt:disabled{cursor:default;opacity:.85}.opt.ok{background:var(--mint);border-color:var(--ok)}.opt.no{background:#ffdbe3;border-color:var(--bad);color:#8a2b45}
+.btn{display:block;margin:14px auto 0;border:0;border-radius:99px;padding:10px 28px;background:var(--pink);color:#fff;font:800 1.1rem 'Baloo 2',sans-serif;cursor:pointer;box-shadow:0 4px 0 #e0709a}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #e0709a}
+.btn.alt{background:var(--lav);color:var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.1)}
+.fb{min-height:1.6em;font-weight:700;margin-top:6px}
+.fc{perspective:900px;cursor:pointer}.fi{display:grid;transition:transform .5s;transform-style:preserve-3d}.flip .fi{transform:rotateY(180deg)}
+.f,.b{grid-area:1/1;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;border-radius:28px;border:4px solid var(--pink2);backface-visibility:hidden;font:800 1.3rem/1.4 'Baloo 2',sans-serif}
+.f{background:var(--card)}.b{background:var(--yel);transform:rotateY(180deg)}.f small,.b small{font:600 .85rem Quicksand;color:var(--soft);margin-top:10px}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.end{text-align:center}.end .big{font-size:4rem}.stk{font-size:2rem;min-height:2.4rem}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}
+.fl{position:absolute;bottom:35%;font-size:1.8rem;animation:fl 1.5s ease-out forwards}
+@keyframes fl{0%{transform:translate(0,0) scale(.3);opacity:1}100%{transform:translate(var(--dx),-260px) scale(1.3) rotate(var(--r));opacity:0}}
+.brk{position:absolute;left:50%;top:40%;font-size:6rem;margin-left:-3rem;animation:brk 1.3s ease-in forwards}
+@keyframes brk{0%{transform:scale(.2)}20%{transform:scale(1.2) rotate(-8deg)}35%{transform:rotate(8deg)}50%{transform:rotate(-5deg);opacity:1}100%{transform:translateY(240px) rotate(25deg);opacity:0}}
+.toast{position:fixed;left:50%;top:30%;transform:translateX(-50%);background:var(--card);border:4px solid var(--pink);border-radius:28px;padding:14px 28px;text-align:center;font:800 1.2rem 'Baloo 2',sans-serif;z-index:10;animation:tp 2s forwards;box-shadow:0 8px 0 var(--pink2)}.toast div{font-size:3.5rem}
+@keyframes tp{0%{transform:translateX(-50%) scale(.3)}15%{transform:translateX(-50%) scale(1.15)}25%{transform:translateX(-50%) scale(1)}85%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-30px)}}
+:focus-visible{outline:4px solid var(--blue);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="fx"></div>
+<main>
+<div class="top"><button class="pill" id="coin" title="Xu của bạn">🪙 0</button><button class="pill" id="snd" aria-label="Bật tắt âm thanh">🔔 Âm thanh</button></div>
+
+<section id="home">
+<h1>Ôn tập Tư tưởng HCM 🍼</h1>
+<p class="sub">Ôn cuối kì thật nhẹ nhàng cùng bé nhé 💕</p>
+<div class="chips" id="chips"></div>
+<button class="mode m1" onclick="start('game')"><span class="e">🎮</span><span><b>Game giải đố có thưởng</b>10 câu, 3 tim, đúng liên tiếp nhận sticker!</span></button>
+<button class="mode m2" onclick="start('flash')"><span class="e">🃏</span><span><b>Flashcard</b>Lật thẻ, thuộc rồi thì bỏ qua</span></button>
+<button class="mode m3" onclick="start('prac')"><span class="e">📝</span><span><b>Trắc nghiệm thường</b>Làm thoải mái, không mất tim</span></button>
+<p class="sub" id="cnt"></p>
+</section>
+
+<section id="quiz" hidden></section>
+
+<section id="flash" hidden></section>
+
+<section id="end" hidden></section>
+</main>
+
+<script>
+const D=`1~Tư tưởng HCM là hệ thống quan điểm về vấn đề gì?~Cách mạng Việt Nam~Kinh tế thế giới~Văn hóa phương Tây~Quân sự quốc tế
+1~Tư tưởng HCM vận dụng sáng tạo chủ nghĩa nào?~Chủ nghĩa Mác – Lênin~Chủ nghĩa Tam dân~Chủ nghĩa tư bản~Chủ nghĩa Khổng – Mạnh
+1~Tư tưởng HCM kế thừa những gì?~Truyền thống dân tộc và văn hóa nhân loại~Chỉ truyền thống phong kiến~Chỉ văn hóa phương Tây~Chỉ Nho giáo
+1~Vai trò của tư tưởng HCM đối với cuộc đấu tranh của dân tộc?~Dẫn lối cho cuộc đấu tranh giành thắng lợi~Chỉ có giá trị thời chiến~Thay thế chủ nghĩa Mác – Lênin~Chỉ mang tính lý thuyết
+2~Tư tưởng HCM có mấy cơ sở hình thành?~3 cơ sở~2 cơ sở~4 cơ sở~5 cơ sở
+2~Ba cơ sở hình thành tư tưởng HCM là?~Thực tiễn – lý luận – chủ quan (bản thân Bác)~Kinh tế – chính trị – văn hóa~Gia đình – quê hương – bạn bè~Lịch sử – địa lý – quân sự
+2~Cơ sở lý luận quan trọng nhất của tư tưởng HCM?~Chủ nghĩa Mác – Lênin~Nho giáo~Phật giáo~Chủ nghĩa Tam dân
+2~Cha của Bác Hồ là ai?~Nguyễn Sinh Sắc~Nguyễn Sinh Khiêm~Đinh Văn Can~Phan Bội Châu
+2~Mẹ của Bác Hồ là ai?~Hoàng Thị Loan~Nguyễn Thị Thanh~Nguyễn Thị Minh Khai~Võ Thị Sáu
+2~Anh trai Bác là ai? Chị gái Bác là ai?~Nguyễn Sinh Khiêm – Nguyễn Thị Thanh~Nguyễn Sinh Sắc – Hoàng Thị Loan~Nguyễn Thị Thanh – Nguyễn Sinh Khiêm~Phan Bội Châu – Phan Châu Trinh
+2~Quê hương Bác ở đâu?~Làng Sen, Kim Liên, Nam Đàn, Nghệ An~Làng Hoàng Trù, Hà Tĩnh~Huế, Thừa Thiên~Hà Nội
+2~Pháp xâm lược nước ta vào năm nào?~1858~1884~1911~1945
+2~Pháp có mấy chính sách xâm lược (cai trị) nước ta?~3 chính sách~2 chính sách~4 chính sách~5 chính sách
+2~Xã hội Việt Nam cuối thế kỉ XIX có mấy mâu thuẫn quan trọng?~2 mâu thuẫn~3 mâu thuẫn~4 mâu thuẫn~5 mâu thuẫn
+2~Hai mâu thuẫn quan trọng của xã hội Việt Nam là?~Nông dân với địa chủ phong kiến; toàn dân Việt Nam với thực dân Pháp~Công nhân với tư sản; địa chủ với tư sản~Nông dân với tư sản; trí thức với phong kiến~Tư sản với thực dân Pháp; công nhân với địa chủ
+2~Xã hội Việt Nam lúc đó có mấy giai tầng?~5 giai tầng~3 giai tầng~4 giai tầng~6 giai tầng
+2~Phong trào nào đấu tranh theo lập trường phong kiến?~Cần Vương, khởi nghĩa Yên Thế~Đông Du~Duy Tân~Đông Kinh Nghĩa Thục
+2~Phong trào Đông Du và Việt Nam Quang Phục Hội do ai lãnh đạo?~Phan Bội Châu~Phan Châu Trinh~Đinh Văn Can~Nguyễn Ái Quốc
+2~Phong trào Duy Tân do ai khởi xướng?~Phan Châu Trinh~Phan Bội Châu~Đinh Văn Can~Hoàng Hoa Thám
+2~Đông Kinh Nghĩa Thục gắn với ai?~Đinh Văn Can~Phan Châu Trinh~Phan Bội Châu~Nguyễn Sinh Sắc
+2~Giá trị truyền thống dân tộc Việt Nam gồm?~Yêu nước, đoàn kết, lạc quan yêu đời~Hiếu chiến, cần cù, tiết kiệm~Yêu nước, trọng thương, hiếu học~Đoàn kết, nhẫn nại, khiêm tốn
+2~Văn hóa phương Đông mà Bác tiếp thu gồm?~Nho giáo, Phật giáo, chủ nghĩa Tam dân~Nho giáo, Thiên Chúa giáo, Hồi giáo~Phật giáo, Đạo giáo, chủ nghĩa duy vật~Chủ nghĩa Tam dân, Khai sáng, Nho giáo
+2~Bác tiếp cận văn hóa phương Tây khi mấy tuổi, qua khẩu hiệu nào?~13 tuổi, “Tự do – Bình đẳng – Bác ái”~10 tuổi, “Độc lập – Tự do – Hạnh phúc”~21 tuổi, “Dân tộc – Dân quyền – Dân sinh”~30 tuổi, “Dân chủ – Công bằng – Văn minh”
+2~Quá trình hình thành tư tưởng HCM trải qua mấy giai đoạn?~5 giai đoạn~3 giai đoạn~4 giai đoạn~6 giai đoạn
+2~Trước 6/1911 là giai đoạn nào?~Hình thành tư tưởng yêu nước và chí hướng cách mạng~Tìm tòi, khảo nghiệm, tìm ra con đường cứu nước~Hình thành cơ bản tư tưởng về con đường cách mạng VN~Tiếp tục phát triển và hoàn thiện
+2~Giai đoạn 1911 – 1920 là gì?~Tìm tòi, khảo nghiệm, tìm ra con đường cứu nước~Hình thành tư tưởng yêu nước và chí hướng cách mạng~Vượt qua khó khăn thử thách, kiên trì đường lối~Hình thành cơ bản tư tưởng về con đường CMVN
+2~Giai đoạn “hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam” diễn ra khi nào?~1921 – 1930~1911 – 1920~1930 – 1941~1941 – 1969
+2~Giai đoạn 1930 – 1941 là gì?~Vượt qua khó khăn thử thách, kiên trì đường lối, phương pháp cách mạng đúng đắn, sáng tạo~Hình thành tư tưởng yêu nước~Tìm ra con đường cứu nước~Tiếp tục phát triển và hoàn thiện
+2~Giai đoạn 1941 – 1969 là gì?~Tư tưởng HCM tiếp tục phát triển và hoàn thiện, soi đường cho sự nghiệp cách mạng~Hình thành tư tưởng yêu nước và chí hướng cách mạng~Tìm tòi, khảo nghiệm con đường cứu nước~Hình thành cơ bản tư tưởng về con đường CMVN
+2~Tác phẩm Đường Kách Mệnh, Cương lĩnh tháng 2, Hội VN Cách mạng Thanh niên thuộc giai đoạn nào?~1921 – 1930~1911 – 1920~1930 – 1941~1941 – 1969
+2~Sự kiện nào thuộc giai đoạn 1911 – 1920?~Đọc Luận cương của Lênin, gửi yêu sách 8 điểm~Viết Đường Kách Mệnh~Thành lập Hội VN Cách mạng Thanh niên~Đọc Tuyên ngôn độc lập
+3~Nội dung cốt lõi của yêu sách 8 điểm gửi hội nghị Véc-xay là gì?~Tự do dân chủ – bình đẳng pháp lý~Độc lập dân tộc~Ruộng đất cho dân cày~Đánh đế quốc và phong kiến
+3~Bác lấy tên Nguyễn Ái Quốc vào năm nào?~1919~1911~1930~1945
+3~Bác đọc mấy bản tuyên ngôn (Mỹ, Pháp) trong quá trình tìm đường?~2 bản (của Mỹ và của Pháp)~1 bản~3 bản~4 bản
+3~Nội dung cốt lõi của vấn đề dân tộc thuộc địa là gì?~Độc lập dân tộc~Chủ nghĩa xã hội~Giải phóng giai cấp~Liên minh công – nông
+3~Nội dung cốt lõi của Cương lĩnh tháng 2/1930?~Đánh đế quốc và phong kiến, làm cho Việt Nam hoàn toàn độc lập~Chỉ đánh đế quốc~Xây dựng chủ nghĩa xã hội ngay~Xây dựng khối đoàn kết toàn dân
+3~Bác tuyên bố “quyền lợi dân tộc cao hơn hết thảy” tại hội nghị mấy?~Hội nghị 8~Hội nghị 6~Hội nghị 7~Hội nghị 10
+3~“Dù đốt cả dãy Trường Sơn cũng phải kiên quyết giành cho được độc lập” nói trong hoàn cảnh nào?~Cách mạng tháng Tám, thập tử nhất sinh~Chiến dịch Điện Biên Phủ~Chống Mỹ phá hoại miền Bắc~Khởi nghĩa Yên Thế
+3~Bác đọc Tuyên ngôn độc lập vào ngày nào?~2/9/1945~19/12/1946~19/5/1941~3/2/1930
+3~Bác ra Lời kêu gọi toàn quốc kháng chiến vào ngày nào?~19/12/1946~2/9/1945~7/5/1954~30/4/1975
+3~Khi Mỹ phá hoại miền Bắc, Bác nói gì?~“Không có gì quý hơn độc lập, tự do”~“Quyền lợi dân tộc cao hơn hết thảy”~“Đoàn kết, đoàn kết, đại đoàn kết”~“Cần, kiệm, liêm, chính”
+3~Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?~Con đường cách mạng vô sản~Con đường tư sản~Con đường phong kiến~Con đường cải cách
+3~Cách mạng giải phóng dân tộc do ai lãnh đạo?~Đảng Cộng sản~Giai cấp tư sản~Giai cấp nông dân~Trí thức yêu nước
+3~Cách mạng giải phóng dân tộc là sự nghiệp của ai?~Đoàn kết toàn dân, trên cơ sở liên minh công – nông~Giai cấp công nhân~Giai cấp nông dân~Quân đội
+3~Quan điểm sáng tạo nhất trong 5 quan điểm về cách mạng giải phóng dân tộc?~Chủ động, sáng tạo, có thể thắng lợi trước cách mạng vô sản chính quốc~Phải đi theo con đường vô sản~Do Đảng Cộng sản lãnh đạo~Phải bằng bạo lực
+3~Cách mạng giải phóng dân tộc phải tiến hành bằng gì?~Bạo lực~Cải cách~Ngoại giao thuần túy~Thỏa hiệp
+3~Bác nêu mấy đặc trưng (lĩnh vực) bản chất của chủ nghĩa xã hội?~5~4~6~3
+3~Cương lĩnh 1991 nêu mấy đặc trưng bản chất của CNXH?~6 đặc trưng~5 đặc trưng~8 đặc trưng~4 đặc trưng
+3~Đặc trưng số 6 trong Cương lĩnh 1991 nói về lĩnh vực nào?~Quan hệ quốc tế (hữu nghị, hợp tác với các nước)~Kinh tế~Văn hóa~Con người
+3~Đại hội X nêu đặc trưng nào?~Công bằng, dân chủ, văn minh~Dân chủ, công bằng, văn minh~Độc lập, tự do, hạnh phúc~Giàu mạnh, công bằng, dân chủ
+3~Cương lĩnh bổ sung, phát triển 2011 nêu thứ tự?~Dân chủ, công bằng, văn minh~Công bằng, dân chủ, văn minh~Văn minh, dân chủ, công bằng~Dân chủ, văn minh, công bằng
+3~Mục tiêu tổng quát của CNXH ở Việt Nam?~Nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ, giàu mạnh~Nước Việt Nam giàu mạnh, hiện đại~Nước Việt Nam không còn giai cấp~Nước Việt Nam có nền kinh tế tư bản
+3~Bác nêu mấy mục tiêu của chủ nghĩa xã hội?~5 mục tiêu~3 mục tiêu~4 mục tiêu~6 mục tiêu
+3~Mục tiêu chính trị của CNXH gắn với cụm từ nào?~Cán bộ là đầy tớ trung thành của nhân dân~Văn hóa soi đường cho quốc dân đi~Giải phóng phụ nữ~4 hình thức sở hữu
+3~Mục tiêu kinh tế trong thời kì quá độ gắn với điều gì?~Hình thành 4 hình thức sở hữu~Văn hóa soi đường~Giải phóng phụ nữ~Cán bộ là đầy tớ
+3~Mục tiêu văn hóa gắn với câu nào?~Văn hóa soi đường cho quốc dân đi~Cán bộ là đầy tớ~4 hình thức sở hữu~Giải phóng phụ nữ
+3~Mục tiêu quan hệ xã hội – con người gồm?~Giải phóng phụ nữ, xây dựng con người~Hình thành 4 hình thức sở hữu~Cán bộ là đầy tớ trung thành~Văn hóa soi đường
+3~Động lực bao trùm của chủ nghĩa xã hội là gì?~Con người (cả cộng đồng và cá nhân)~Tiền bạc~Khoa học kĩ thuật~Quân đội
+3~Biện pháp vật chất (kinh tế) phát huy động lực là gì?~Đảm bảo lợi ích của dân~Công bằng dân chủ~Giáo dục đạo đức~Tăng cường pháp luật
+3~Biện pháp tinh thần phát huy động lực là gì?~Công bằng, dân chủ~Đảm bảo lợi ích của dân~Nâng cao đời sống vật chất~Mở rộng thương mại
+3~Ba thứ giặc “nội xâm” là gì?~Tham ô, lãng phí, quan liêu~Đói, dốt, hèn~Tham ô, bè phái, lười biếng~Quan liêu, mê tín, lãng phí
+3~Có mấy phương thức quá độ lên CNXH?~2 phương thức (gián tiếp và trực tiếp)~1 phương thức~3 phương thức~4 phương thức
+3~Độ dài của thời kì quá độ theo Bác?~Khó khăn, gian khổ, phức tạp, lâu dài~Ngắn, dễ dàng~Nhanh chóng, đơn giản~Không xác định được
+3~Hiện nay ta đang ở thời điểm nào của thời kì quá độ?~Chặng tiếp theo, đẩy mạnh công nghiệp hóa – hiện đại hóa~Chặng đầu tiên~Chặng cuối cùng~Chưa bắt đầu
+3~Đặc điểm của thời kì quá độ ở Việt Nam?~Bỏ qua giai đoạn tư bản chủ nghĩa, tiến thẳng lên CNXH~Phải qua giai đoạn tư bản chủ nghĩa~Quay lại phong kiến~Chỉ phát triển nông nghiệp
+3~Hai nhiệm vụ của thời kì quá độ?~Cải tạo xã hội cũ, xây dựng xã hội mới và xây dựng cơ sở vật chất – kĩ thuật của CNXH~Chỉ đánh đuổi giặc ngoại xâm~Chỉ phát triển kinh tế~Xây dựng quân đội và ngoại giao
+3~Nhiệm vụ trọng tâm của thời kì quá độ?~Lấy xây dựng làm trọng tâm~Lấy phá bỏ làm trọng tâm~Lấy đấu tranh giai cấp làm trọng tâm~Lấy quân sự làm trọng tâm
+3~HCM đề ra mấy nguyên tắc xây dựng CNXH trong thời kì quá độ?~4 nguyên tắc~3 nguyên tắc~5 nguyên tắc~8 nguyên tắc
+4~Để xây dựng Đảng trong sạch vững mạnh, Bác đặt ra mấy vấn đề?~2 vấn đề (Đảng là đạo đức, Đảng là văn minh)~3 vấn đề~4 vấn đề~5 vấn đề
+4~Bác nêu mấy nguyên tắc xây dựng Đảng?~8 nguyên tắc~5 nguyên tắc~6 nguyên tắc~10 nguyên tắc
+4~Tập trung dân chủ còn gọi là nguyên tắc gì?~Nguyên tắc tổ chức~Nguyên tắc lãnh đạo~Nguyên tắc sinh hoạt~Nguyên tắc đoàn kết
+4~“Tập thể lãnh đạo, cá nhân phụ trách” là nguyên tắc gì?~Nguyên tắc lãnh đạo~Nguyên tắc tổ chức~Nguyên tắc sinh hoạt~Nguyên tắc đạo đức
+4~“Tự phê bình và phê bình” là nguyên tắc gì?~Nguyên tắc sinh hoạt~Nguyên tắc tổ chức~Nguyên tắc lãnh đạo~Nguyên tắc kỉ luật
+4~Để xây dựng Nhà nước trong sạch vững mạnh, Bác đặt ra mấy yêu cầu?~3 yêu cầu~2 yêu cầu~4 yêu cầu~5 yêu cầu
+4~Kì thi tuyển cán bộ theo Bác gồm mấy môn?~6 môn~4 môn~5 môn~8 môn
+4~Sáu môn thi gồm?~Sử, Địa, Chính trị, Pháp luật, Kinh tế, Ngoại ngữ~Toán, Lý, Hóa, Sử, Địa, Văn~Sử, Địa, Văn, Pháp luật, Kinh tế, Toán~Chính trị, Quân sự, Văn, Sử, Địa, Ngoại ngữ
+4~Quốc hội khóa I bầu được bao nhiêu đại biểu?~333 đại biểu~222 đại biểu~444 đại biểu~500 đại biểu
+5~Quan điểm của Bác về đại đoàn kết dân tộc gồm mấy quan điểm?~5 quan điểm~3 quan điểm~4 quan điểm~6 quan điểm
+5~Có mấy phương thức xây dựng khối đại đoàn kết dân tộc?~3 phương thức~2 phương thức~4 phương thức~5 phương thức
+5~Có mấy điều kiện xây dựng khối đại đoàn kết dân tộc?~3 điều kiện~2 điều kiện~4 điều kiện~5 điều kiện
+5~Có mấy nguyên tắc xây dựng mặt trận?~4 nguyên tắc~3 nguyên tắc~5 nguyên tắc~8 nguyên tắc
+5~Tên mặt trận đầu tiên là gì?~Hội Phản đế Đồng minh Đông Dương~Mặt trận Việt Minh~Mặt trận Liên Việt~Mặt trận Tổ quốc Việt Nam
+5~Mặt trận gắn liền với Cách mạng tháng Tám?~Mặt trận Việt Minh~Mặt trận Liên Việt~Hội Phản đế Đồng minh~Mặt trận Giải phóng miền Nam
+5~Mặt trận gắn liền với chiến dịch Điện Biên Phủ?~Mặt trận Liên Việt~Mặt trận Việt Minh~Hội Phản đế Đồng minh~Mặt trận Tổ quốc Việt Nam
+5~Mặt trận gắn liền với miền Nam?~Mặt trận Dân tộc Giải phóng miền Nam Việt Nam~Mặt trận Liên Việt~Mặt trận Việt Minh~Mặt trận Tổ quốc Việt Nam
+5~Mặt trận hiện nay là gì?~Mặt trận Tổ quốc Việt Nam~Mặt trận Liên Việt~Mặt trận Việt Minh~Hội Phản đế Đồng minh
+6~Bác nêu mấy chuẩn mực (phẩm chất) đạo đức?~4 chuẩn mực~3 chuẩn mực~5 chuẩn mực~8 chuẩn mực
+6~Chuẩn mực đạo đức bao trùm, chi phối các chuẩn mực còn lại?~Trung với nước, hiếu với dân~Thương yêu con người~Cần, kiệm, liêm, chính~Tinh thần quốc tế trong sáng
+6~Phẩm chất gắn với hoạt động hằng ngày là gì?~Cần, kiệm, liêm, chính, chí công vô tư~Trung với nước, hiếu với dân~Thương yêu con người~Tinh thần quốc tế trong sáng
+6~“Khách đặc biệt” của Bác là ai?~Trẻ em~Thanh niên~Phụ nữ~Người già
+6~Tình yêu thương của Bác dành cho ai?~Cả nhân loại, người cùng khổ, bị áp bức bóc lột, bạn bè, đồng chí~Chỉ đồng chí trong Đảng~Chỉ nhân dân Việt Nam~Chỉ giai cấp công nhân
+6~Bác nêu mấy nguyên tắc xây dựng đạo đức?~3 nguyên tắc~2 nguyên tắc~4 nguyên tắc~5 nguyên tắc
+6~Nguyên tắc xây dựng đạo đức quan trọng nhất?~Nói đi đôi với làm~Xây đi đôi với chống~Tu dưỡng đạo đức suốt đời~Học tập thường xuyên`.trim().split("\n").map(l=>{const [c,q,a,...w]=l.split("~");return{c:+c,q,a,w}});
+const $=s=>document.querySelector(s),STK=["🧸","🦄","🍰","🌈","🐰","🍓","🎀","🐣","🍭","⭐"];
+let sel=0,coins=0,mute=false,deck=[],i=0,mode="",lives=3,streak=0,right=0,got=[],locked=false,known=0,total=0,ctx;
+const sh=a=>{a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[a[k],a[j]]=[a[j],a[k]]}return a};
+const pool=()=>D.filter(d=>!sel||d.c===sel);
+function snd(n,t="sine",d=.12,v=.14){if(mute)return;try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();n.forEach((f,k)=>{const o=ctx.createOscillator(),g=ctx.createGain(),s=ctx.currentTime+k*d;o.type=t;o.frequency.value=f;g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.001,s+d*1.8);o.connect(g);g.connect(ctx.destination);o.start(s);o.stop(s+d*2)})}catch(e){}}
+const S={ok:()=>snd([784,988,1175,1568]),no:()=>snd([330,277,208],"triangle",.2),pop:()=>snd([660,880],"sine",.06),win:()=>snd([523,659,784,1047,1319,1568],"sine",.12)};
+function burst(){const f=$("#fx"),e=["💖","✨","💗","⭐","💕"];for(let k=0;k<16;k++){const s=document.createElement("span");s.className="fl";s.textContent=e[k%5];s.style.left=(15+Math.random()*70)+"%";s.style.setProperty("--dx",(Math.random()*160-80)+"px");s.style.setProperty("--r",(Math.random()*90-45)+"deg");s.style.animationDelay=(Math.random()*.25)+"s";f.appendChild(s);setTimeout(()=>s.remove(),2000)}}
+function broke(){const s=document.createElement("div");s.className="brk";s.textContent="💔";$("#fx").appendChild(s);setTimeout(()=>s.remove(),1400)}
+function toast(e,t){const d=document.createElement("div");d.className="toast";d.innerHTML="<div>"+e+"</div>"+t;document.body.appendChild(d);setTimeout(()=>d.remove(),2000)}
+function show(id){document.querySelectorAll("section").forEach(s=>s.hidden=s.id!==id);scrollTo(0,0)}
+function coin(){$("#coin").textContent="🪙 "+coins}
+function chips(){const n=["Tất cả","Chương 1","Chương 2","Chương 3","Chương 4","Chương 5","Chương 6"];$("#chips").innerHTML=n.map((t,k)=>`<button class="chip${k===sel?" on":""}" onclick="sel=${k};S.pop();chips()">${t}</button>`).join("");$("#cnt").textContent="Đang có "+pool().length+" câu trong phần ôn này 🌸"}
+function start(m){mode=m;S.pop();if(m==="flash"){deck=sh(pool());total=deck.length;known=0;show("flash");drawF();return}deck=sh(pool());if(m==="game")deck=deck.slice(0,10);i=0;lives=3;streak=0;right=0;got=[];show("quiz");drawQ()}
+function hud(){const g=mode==="game";return`<div class="hud"><span>Câu ${i+1}/${deck.length}</span><span>${g?"❤️".repeat(lives)+"🤍".repeat(3-lives)+" · ":""}🔥 ${streak}</span></div><div class="bar"><i style="width:${i/deck.length*100}%"></i></div>`}
+function drawQ(){locked=false;const q=deck[i],o=sh([q.a,...q.w]);$("#quiz").innerHTML=`<div class="card">${hud()}<div class="q">${q.q}</div>${o.map(x=>`<button class="opt" onclick="pick(this)">${x}</button>`).join("")}<div class="fb" id="fb"></div><div id="nx"></div></div>`}
+function pick(b){if(locked)return;locked=true;const q=deck[i],ok=b.textContent===q.a;document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.textContent===q.a)x.classList.add("ok")});
+if(ok){right++;streak++;S.ok();burst();$("#fb").textContent="Giỏi quá trời! 🥰";if(mode==="game"){coins+=10+(streak>1?5:0);coin();if(streak%3===0){const s=STK[got.length%STK.length];got.push(s);setTimeout(()=>{S.win();toast(s,"Sticker mới! Đúng "+streak+" câu liên tiếp")},700)}}}
+else{b.classList.add("no");streak=0;S.no();broke();$("#fb").textContent="Hic, đáp án đúng là: "+q.a;if(mode==="game")lives--}
+const last=i>=deck.length-1||(mode==="game"&&lives<=0);$("#nx").innerHTML=`<button class="btn" onclick="nextQ()">${last?"Xem kết quả 🎀":"Câu tiếp theo"}</button>`}
+function nextQ(){S.pop();if(i>=deck.length-1||(mode==="game"&&lives<=0))return endQ();i++;drawQ()}
+function endQ(){const n=i+1,p=right/n,dead=mode==="game"&&lives<=0;endScr(dead?"💔":p>=.8?"🏆":p>=.5?"🎀":"🧸",dead?"Hết tim rồi, thử lại nha!":p>=.8?"Xuất sắc!":p>=.5?"Khá lắm bé ơi!":"Cố lên, ôn lại chút nữa nè!",`Đúng ${right}/${n} câu`+(mode==="game"?` · 🪙 ${coins} xu`:""),got.join(" "));if(p>=.5)S.win()}
+function endScr(e,t,s,x){$("#end").innerHTML=`<div class="card end"><div class="big">${e}</div><h2>${t}</h2><p>${s}</p><div class="stk">${x||""}</div><button class="btn" onclick="start('${mode}')">Chơi lại 🔁</button><button class="btn alt" onclick="home()">Về trang chủ 🏠</button></div>`;show("end")}
+function home(){S.pop();show("home");chips()}
+function drawF(){if(!deck.length){S.win();burst();return endScr("🥰","Thuộc hết rồi!","Bạn đã thuộc "+total+" thẻ","🌈🎀🧸")}
+const c=deck[0];$("#flash").innerHTML=`<div class="card"><div class="hud"><span>Đã thuộc ${known}/${total}</span><span>Còn ${deck.length} thẻ</span></div><div class="bar"><i style="width:${known/total*100}%"></i></div><div class="fc" id="fc" onclick="this.classList.toggle('flip');S.pop()"><div class="fi"><div class="f">${c.q}<small>Chạm để lật 👆</small></div><div class="b">${c.a}<small>Chương ${c.c}</small></div></div></div><div class="row"><button class="btn alt" onclick="mark(0)">🥺 Chưa thuộc</button><button class="btn" onclick="mark(1)">🥰 Thuộc rồi</button></div><button class="btn alt" onclick="home()" style="margin-top:20px">Về trang chủ 🏠</button></div>`}
+function mark(k){if(k){known++;S.ok();burst();deck.shift()}else{S.no();deck.push(deck.shift())}setTimeout(drawF,k?350:150)}
+$("#snd").onclick=()=>{mute=!mute;$("#snd").textContent=mute?"🔕 Tắt tiếng":"🔔 Âm thanh";S.pop()};
+chips();coin();
+</script>
+</body>
+</html>
